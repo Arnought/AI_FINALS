@@ -1338,6 +1338,9 @@ GameObject:
   - component: {fileID: 66916671695056200}
   - component: {fileID: 8898516834573522016}
   - component: {fileID: 5040929093763685014}
+  - component: {fileID: 5305250772507723919}
+  - component: {fileID: 3172337613884200523}
+  - component: {fileID: 6794119272030761513}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -1374,8 +1377,8 @@ Animator:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3507969105433848503}
   m_Enabled: 1
-  m_Avatar: {fileID: 9000000, guid: 0308cf4e83cf517488b60af58b290fe0, type: 3}
-  m_Controller: {fileID: 9100000, guid: 2be64f57d7d213648aa9b2e5e8e0a39b, type: 2}
+  m_Avatar: {fileID: 9000000, guid: c49e0c01329654c4fa8e642710e8c08f, type: 2}
+  m_Controller: {fileID: 9100000, guid: 00565a461d0b211439687adae533dd31, type: 2}
   m_CullingMode: 1
   m_UpdateMode: 0
   m_ApplyRootMotion: 1
@@ -1409,6 +1412,55 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &5305250772507723919
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3507969105433848503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df0c009bd6de0dc4fbf38238d1dd21b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  patrolPoints:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  player: {fileID: 0}
+  chaseDistance: 8
+  attackDistance: 2.2
+--- !u!114 &3172337613884200523
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3507969105433848503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b6baf2f640bb14d80a4702f9472b5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 100
+  animator: {fileID: 8898516834573522016}
+  agent: {fileID: 5040929093763685014}
+--- !u!114 &6794119272030761513
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3507969105433848503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8850a26b813e1df4bbf5a8000dd2cb17, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  damage: 1
+  destroyOnHit: 0
 --- !u!1 &3887062734426905446
 GameObject:
   m_ObjectHideFlags: 0
